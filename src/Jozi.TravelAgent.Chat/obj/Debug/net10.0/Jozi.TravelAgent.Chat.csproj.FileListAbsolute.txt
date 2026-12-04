@@ -1,0 +1,140 @@
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.exe
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.deps.json
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.runtimeconfig.json
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.pdb
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.BedrockAgentCore.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.BedrockRuntime.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.CloudWatchLogs.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.Core.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.Extensions.Numerics.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Configuration.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Logging.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\OpenTelemetry.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\OpenTelemetry.Api.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\OpenTelemetry.Exporter.OpenTelemetryProtocol.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Spectre.Console.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Spectre.Console.Ansi.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\System.IO.Hashing.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AgentCore.Evaluations.Otel.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Jozi.TravelAgent.pdb
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AgentCore.Evaluations.Otel.pdb
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.AssemblyInfo.cs
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.Tra.C578E63B.Up2Date
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\jozi-chat.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\refint\jozi-chat.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\jozi-chat.pdb
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.genruntimeconfig.cache
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\ref\jozi-chat.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.exe
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.deps.json
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.runtimeconfig.json
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.pdb
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.BedrockAgentCore.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.BedrockRuntime.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.CloudWatchLogs.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.Core.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.Extensions.Numerics.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Configuration.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Logging.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\OpenTelemetry.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\OpenTelemetry.Api.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\OpenTelemetry.Exporter.OpenTelemetryProtocol.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Spectre.Console.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Spectre.Console.Ansi.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\System.IO.Hashing.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AgentCore.Evaluations.Otel.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Jozi.TravelAgent.pdb
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AgentCore.Evaluations.Otel.pdb
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.AssemblyInfo.cs
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.sourcelink.json
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.Tra.C578E63B.Up2Date
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\jozi-chat.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\refint\jozi-chat.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\jozi-chat.pdb
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.genruntimeconfig.cache
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\ref\jozi-chat.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.exe
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.deps.json
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.runtimeconfig.json
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\jozi-chat.pdb
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.BedrockAgentCore.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.BedrockRuntime.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.CloudWatchLogs.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.Core.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AWSSDK.Extensions.Numerics.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Configuration.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Logging.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\OpenTelemetry.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\OpenTelemetry.Api.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\OpenTelemetry.Exporter.OpenTelemetryProtocol.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Spectre.Console.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Spectre.Console.Ansi.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\System.IO.Hashing.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AgentCore.Evaluations.Otel.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\Jozi.TravelAgent.pdb
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\bin\Debug\net10.0\AgentCore.Evaluations.Otel.pdb
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.AssemblyInfo.cs
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.sourcelink.json
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.Tra.C578E63B.Up2Date
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\jozi-chat.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\refint\jozi-chat.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\jozi-chat.pdb
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\Jozi.TravelAgent.Chat.genruntimeconfig.cache
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Chat\obj\Debug\net10.0\ref\jozi-chat.dll

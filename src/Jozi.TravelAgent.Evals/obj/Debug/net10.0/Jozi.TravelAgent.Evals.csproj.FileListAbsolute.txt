@@ -1,0 +1,93 @@
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\jozi-evals.exe
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\jozi-evals.deps.json
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\jozi-evals.runtimeconfig.json
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\jozi-evals.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\jozi-evals.pdb
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AWSSDK.BedrockAgentCore.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AWSSDK.BedrockRuntime.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AWSSDK.CloudWatchLogs.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AWSSDK.Core.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AWSSDK.Extensions.Numerics.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Configuration.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Logging.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\OpenTelemetry.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\OpenTelemetry.Api.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\OpenTelemetry.Exporter.OpenTelemetryProtocol.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Spectre.Console.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Spectre.Console.Ansi.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\System.IO.Hashing.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AgentCore.Evaluations.Otel.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Jozi.TravelAgent.pdb
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AgentCore.Evaluations.Otel.pdb
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.AssemblyInfo.cs
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.Tra.9F55B308.Up2Date
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\jozi-evals.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\refint\jozi-evals.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\jozi-evals.pdb
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.genruntimeconfig.cache
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\ref\jozi-evals.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\jozi-evals.exe
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\jozi-evals.deps.json
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\jozi-evals.runtimeconfig.json
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\jozi-evals.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\jozi-evals.pdb
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AWSSDK.BedrockAgentCore.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AWSSDK.BedrockRuntime.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AWSSDK.CloudWatchLogs.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AWSSDK.Core.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AWSSDK.Extensions.Numerics.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Configuration.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Logging.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\OpenTelemetry.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\OpenTelemetry.Api.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\OpenTelemetry.Exporter.OpenTelemetryProtocol.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Spectre.Console.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Spectre.Console.Ansi.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\System.IO.Hashing.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AgentCore.Evaluations.Otel.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\Jozi.TravelAgent.pdb
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\bin\Debug\net10.0\AgentCore.Evaluations.Otel.pdb
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.AssemblyInfo.cs
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.sourcelink.json
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.Tra.9F55B308.Up2Date
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\jozi-evals.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\refint\jozi-evals.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\jozi-evals.pdb
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\Jozi.TravelAgent.Evals.genruntimeconfig.cache
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent.Evals\obj\Debug\net10.0\ref\jozi-evals.dll

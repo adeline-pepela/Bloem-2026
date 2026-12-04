@@ -1,0 +1,47 @@
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\Jozi.TravelAgent.deps.json
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\Jozi.TravelAgent.pdb
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\AgentCore.Evaluations.Otel.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\AgentCore.Evaluations.Otel.pdb
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.AssemblyInfo.cs
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.Tra.4674BA81.Up2Date
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\refint\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.pdb
+C:\Users\user\Downloads\Net Africa 2026\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\ref\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\Jozi.TravelAgent.deps.json
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\Jozi.TravelAgent.pdb
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\AgentCore.Evaluations.Otel.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\AgentCore.Evaluations.Otel.pdb
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.AssemblyInfo.cs
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.sourcelink.json
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.Tra.4674BA81.Up2Date
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\refint\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.pdb
+C:\Users\user\Downloads\Net Africa\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\ref\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\Jozi.TravelAgent.deps.json
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\Jozi.TravelAgent.pdb
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\AgentCore.Evaluations.Otel.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\bin\Debug\net10.0\AgentCore.Evaluations.Otel.pdb
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.AssemblyInfo.cs
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.sourcelink.json
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.Tra.4674BA81.Up2Date
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\refint\Jozi.TravelAgent.dll
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\Jozi.TravelAgent.pdb
+C:\Users\user\Downloads\Net Africa 2026\src\Jozi.TravelAgent\obj\Debug\net10.0\ref\Jozi.TravelAgent.dll
