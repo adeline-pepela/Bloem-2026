@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "lCPNH8/ry8Y=",
+  "dgSpecHash": "+A3AD78irhs=",
   "success": true,
-  "projectFilePath": "C:\\Users\\user\\Downloads\\Net Africa 2026\\src\\Jozi.TravelAgent\\Jozi.TravelAgent.csproj",
+  "projectFilePath": "C:\\Users\\user\\Downloads\\Bloem\\Bloem-2026\\src\\Jozi.TravelAgent\\Jozi.TravelAgent.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\user\\.nuget\\packages\\awssdk.bedrockagentcore\\4.1.0\\awssdk.bedrockagentcore.4.1.0.nupkg.sha512",
     "C:\\Users\\user\\.nuget\\packages\\awssdk.bedrockruntime\\4.1.0\\awssdk.bedrockruntime.4.1.0.nupkg.sha512",

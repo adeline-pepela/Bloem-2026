@@ -1163,11 +1163,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\user\\Downloads\\Net Africa 2026\\src\\AgentCore.Evaluations.Otel\\AgentCore.Evaluations.Otel.csproj",
+      "projectUniqueName": "C:\\Users\\user\\Downloads\\Bloem\\Bloem-2026\\src\\AgentCore.Evaluations.Otel\\AgentCore.Evaluations.Otel.csproj",
       "projectName": "AgentCore.Evaluations.Otel",
-      "projectPath": "C:\\Users\\user\\Downloads\\Net Africa 2026\\src\\AgentCore.Evaluations.Otel\\AgentCore.Evaluations.Otel.csproj",
+      "projectPath": "C:\\Users\\user\\Downloads\\Bloem\\Bloem-2026\\src\\AgentCore.Evaluations.Otel\\AgentCore.Evaluations.Otel.csproj",
       "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\user\\Downloads\\Net Africa 2026\\src\\AgentCore.Evaluations.Otel\\obj\\",
+      "outputPath": "C:\\Users\\user\\Downloads\\Bloem\\Bloem-2026\\src\\AgentCore.Evaluations.Otel\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config"

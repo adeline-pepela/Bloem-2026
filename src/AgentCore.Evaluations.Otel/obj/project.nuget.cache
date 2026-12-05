@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "g2q8Pi377wI=",
+  "dgSpecHash": "/+Hpz1YjrA4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\user\\Downloads\\Net Africa 2026\\src\\AgentCore.Evaluations.Otel\\AgentCore.Evaluations.Otel.csproj",
+  "projectFilePath": "C:\\Users\\user\\Downloads\\Bloem\\Bloem-2026\\src\\AgentCore.Evaluations.Otel\\AgentCore.Evaluations.Otel.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\user\\.nuget\\packages\\awssdk.bedrockagentcore\\4.1.0\\awssdk.bedrockagentcore.4.1.0.nupkg.sha512",
     "C:\\Users\\user\\.nuget\\packages\\awssdk.cloudwatchlogs\\4.1.0\\awssdk.cloudwatchlogs.4.1.0.nupkg.sha512",

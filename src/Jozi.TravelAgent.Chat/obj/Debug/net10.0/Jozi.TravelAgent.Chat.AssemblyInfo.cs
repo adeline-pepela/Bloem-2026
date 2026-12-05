@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("jozi-chat")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+101a7a605631d084aa0c4581dc023506f5aece1b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f9990fcee311def7e5223a7b807c15eaad0431da")]
 [assembly: System.Reflection.AssemblyProductAttribute("jozi-chat")]
 [assembly: System.Reflection.AssemblyTitleAttribute("jozi-chat")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

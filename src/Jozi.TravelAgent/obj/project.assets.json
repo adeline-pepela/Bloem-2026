@@ -1226,11 +1226,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\user\\Downloads\\Net Africa 2026\\src\\Jozi.TravelAgent\\Jozi.TravelAgent.csproj",
+      "projectUniqueName": "C:\\Users\\user\\Downloads\\Bloem\\Bloem-2026\\src\\Jozi.TravelAgent\\Jozi.TravelAgent.csproj",
       "projectName": "Jozi.TravelAgent",
-      "projectPath": "C:\\Users\\user\\Downloads\\Net Africa 2026\\src\\Jozi.TravelAgent\\Jozi.TravelAgent.csproj",
+      "projectPath": "C:\\Users\\user\\Downloads\\Bloem\\Bloem-2026\\src\\Jozi.TravelAgent\\Jozi.TravelAgent.csproj",
       "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\user\\Downloads\\Net Africa 2026\\src\\Jozi.TravelAgent\\obj\\",
+      "outputPath": "C:\\Users\\user\\Downloads\\Bloem\\Bloem-2026\\src\\Jozi.TravelAgent\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -1246,8 +1246,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\user\\Downloads\\Net Africa 2026\\src\\AgentCore.Evaluations.Otel\\AgentCore.Evaluations.Otel.csproj": {
-              "projectPath": "C:\\Users\\user\\Downloads\\Net Africa 2026\\src\\AgentCore.Evaluations.Otel\\AgentCore.Evaluations.Otel.csproj"
+            "C:\\Users\\user\\Downloads\\Bloem\\Bloem-2026\\src\\AgentCore.Evaluations.Otel\\AgentCore.Evaluations.Otel.csproj": {
+              "projectPath": "C:\\Users\\user\\Downloads\\Bloem\\Bloem-2026\\src\\AgentCore.Evaluations.Otel\\AgentCore.Evaluations.Otel.csproj"
             }
           }
         }

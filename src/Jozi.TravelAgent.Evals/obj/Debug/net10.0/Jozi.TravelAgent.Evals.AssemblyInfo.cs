@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("jozi-evals")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+101a7a605631d084aa0c4581dc023506f5aece1b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("jozi-evals")]
 [assembly: System.Reflection.AssemblyTitleAttribute("jozi-evals")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
